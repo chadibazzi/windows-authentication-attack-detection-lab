@@ -1,0 +1,18 @@
+﻿Windows Authentication Detection Lab Network
+
+Domain:
+corp.local
+
+DC01:
+10.0.0.50
+
+WIN11-CLIENT01:
+10.0.0.60
+
+WAZUH01:
+10.0.0.70
+
+KALI01:
+IP address to be assigned after VM installation.
+
+Lab traffic should remain isolated from production systems.
